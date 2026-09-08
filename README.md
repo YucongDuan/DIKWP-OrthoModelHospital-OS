@@ -1,8 +1,10 @@
 # DIKWP OrthoModelHospital OS
 
+Created by Yucong Duan (段玉聪).
+
 DIKWP OrthoModelHospital OS is an open-source, offline-first reference system for building an AI-enabled orthopedic specialty model hospital. It supports clinicians, teaching teams, quality managers, and hospital administrators by turning orthopedic clinical scenarios into DIKWP ledgers, decision cards, action tickets, AI model registries, training packs, safety boundaries, and implementation roadmaps.
 
-This project does **not** provide autonomous diagnosis, treatment, prescription, surgery approval, discharge approval, implant selection, robotic control, or medical-device actuation. It is a governance, education, evidence organization, and clinician-in-the-loop workflow system.
+This project does not provide autonomous diagnosis, treatment, prescription, surgery approval, discharge approval, implant selection, robotic control, or medical-device actuation. It is a governance, education, evidence organization, and clinician-in-the-loop workflow system.
 
 ## Quick Start
 
